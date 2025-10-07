@@ -1,0 +1,531 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background-image: url('assets/Books_\ 1202\ \(1\).png');
+  background-size: cover;
+  background-color: DFDFDF;
+  background-position: center;
+  font-family: 'Roboto', sans-serif;
+  color: black;
+  height: 100vh;
+  overflow: auto;
+  overflow-x: hidden;
+  position: relative;
+}
+
+
+
+.title-container {
+  display: flex;          /* places all children side by side */
+  flex-wrap:nowrap;      /* keeps them on one line */
+  align-items: center;    /* vertically centers them */
+  gap: 1rem;              /* space between each */
+}
+
+.title-container h1,
+.title-container h2,
+.title-container img {
+  flex-shrink: 0;         /* prevents them from squishing */
+}
+
+main {
+  position: relative;
+  z-index: 2;
+  padding: 70px;
+  text-align: left;
+}
+
+.title-stack {
+  position: relative; /* Container for absolute stacking */
+  display: inline-block;
+}
+
+.title {
+  font-family: 'SubwayGraph-R7V', serif;
+  font-size: 8rem;
+  /* position: absolute; */
+  top: 0;
+  left: 0;
+  margin-top: 40px;
+}
+
+.title2 {
+  font-family: 'Orange-Squash-Demo', serif;
+  font-size: 4rem;
+  /* position: absolute; */
+  top: 0;
+  /* left: 100px; */
+  margin-left: 40px;
+}
+
+.title2.main {
+  letter-spacing: -5px; /* adjust value as needed */
+}
+.title3 {
+  font-family: 'Poppins-SemiBold', serif;
+  font-size: 1rem;
+  /* position: absolute; */
+  top: 0;
+  left: 0;
+  margin-left: -300px;
+}
+
+/* Bottom layer */
+.layer1 {
+   color: black;
+  transform: translate(9px, 5px);
+  /* position: absolute; */
+  z-index: 1;
+}
+
+/* Top layer */
+.layer2 {
+  color: rgba(255, 45, 0);
+  transform: translate(-330px, 10px);
+  /* position: absolute; */
+  z-index: 2;
+}
+
+
+.textimage1 {
+  margin-top: -110px;
+  margin-left: 650px;
+}
+
+.textimage2 {
+margin-top: -100px;
+  margin-left: 655px;
+}
+
+.textimage3 {
+  margin-top: -165px;
+  margin-left: 760px;
+}
+
+.star1{
+    margin-top: -250px;
+  margin-left: 860px; 
+  flex-wrap: wrap; 
+  animation: bounce2 0.4s forwards;
+   animation-duration: 2.7s; /* Adjust duration as needed */
+      animation-iteration-count: infinite; /* Makes the animation loop forever */
+      animation-timing-function: ease-in-out; /* Optional: Adjust timing function */
+      animation-direction: alternate;
+}
+
+
+
+.star2{
+    margin-top: -250px;
+  margin-left: 900px; 
+    animation: bounce2 0.4s forwards;
+   animation-duration: 5s; /* Adjust duration as needed */
+      animation-iteration-count: infinite; /* Makes the animation loop forever */
+      animation-timing-function: ease-in-out; /* Optional: Adjust timing function */
+      animation-direction: alternate;
+}
+
+.star3{
+    margin-top: -98px;
+  margin-left: 1080px; 
+    animation: bounce2 0.4s forwards;
+   animation-duration: 2.5s; /* Adjust duration as needed */
+      animation-iteration-count: infinite; /* Makes the animation loop forever */
+      animation-timing-function: ease-in-out; /* Optional: Adjust timing function */
+      animation-direction: alternate;
+}
+
+@keyframes bounce2 {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(10px); }
+  100% { transform: translateY(0); }
+}
+
+/* NAV BAR  */
+
+.navbar {
+  display: flex;
+  justify-content: space-between; /* pushes left + right apart */
+  align-items: center;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+  padding: 1rem;
+  margin-top: -60px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; 
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 0.8rem;
+}
+
+.navbar a:hover {
+  color: rgba(255, 45, 0);           /* hover effect */
+}
+
+.menu{
+   margin-left: 20px; 
+}
+.menu-icon {
+  font-size: 1rem;
+  margin-left: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+
+
+/* The container <div> - needed to position the dropdown content */
+.dropdown {
+  position: relative;
+  display: inline-block;
+  z-index: 5;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {background-color: #000000;
+color: rgb(254, 254, 254);}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {display: block;}
+
+/* Change the background color of the dropdown button when the dropdown content is shown */
+.dropdown:hover .menu-icon {transform: scale(1);}
+
+
+.featured{
+   margin-left: -250px;
+}
+
+    .image-hover-container {
+        display: flex;
+         justify-content: space-between; /* pushes left + right apart */
+        align-items: center;
+        margin-left: 190px;
+        margin-top: -47px;
+        width: 150px; /* Set desired width */
+        height: 40px; /* Set desired height */
+        background-size: 150px; /* Adjust as needed */
+         background-image: url('feauturedimages/featuredcirle.png');
+        transition: background-image 1s ease-in-out; /* Smooth transition */
+    }
+
+    .image-hover-container:hover {
+        background-image: url('feauturedimages/featuredcirle.png'); /* Image on hover */
+    }
+
+       .vertical-line {
+        margin-left: 150px;
+        margin-top: -47px;
+        border-left: 2px solid black; /* Adjust width, style, and color as needed */
+        height: 54px; /* Set the desired height of the line */
+    }
+
+/* GRID */
+
+    .flex-container {
+         display: grid;
+         grid-template-columns: 2.5fr 1fr 1fr;
+        justify-content: space-between; /* Optional: Distributes space between items */
+         height: 600px;
+    }
+
+    .flex-item {
+        flex: 100; /* Allows items to grow and shrink equally */
+        margin: 0 10px; /* Optional: Adds horizontal margin between items */
+        padding: 20px;
+       
+        /* background-color: lightgreen; */
+        
+    }
+
+/* TREND */
+
+.rounded-text-border {
+  border: 2px solid #000000; /* Defines the border: thickness, style, color */
+  border-radius: 20px;      /* Rounds the corners; adjust value for desired roundness */
+  padding: 5px 10px;        /* Adds space between the text and the border */
+  display: inline-block;
+  transition: transform 0.2s ease;    /* Ensures the border wraps tightly around the text */
+}
+
+.rounded-text-border2{
+background-color: rgb(0, 0, 0);
+  border: 2px solid #000000; 
+  border-radius: 20px;
+  color:rgb(255, 255, 255);      
+  padding: 5px 10px;        
+  display: inline-block;    /* Ensures the border wraps tightly around the text */
+}
+
+.rounded-text-border:hover {
+  transform: scale(1.2);          /* grows 20% bigger */
+  background: black;              /* optional: adds background */
+  color: white; 
+  animation: bounceScale 0.4s forwards;                  /* optional: text color change */
+}
+
+@keyframes bounceScale {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.25); }
+  70%  { transform: scale(1.15); }
+  100% { transform: scale(1.2); }
+}
+
+.arrow{
+    width: 15px;
+}
+
+/* .trend1round{
+      position: absolute;
+      top: 570px;
+      left: 50px;
+}
+.trend2round{
+      position: absolute;
+      top: 570px;
+      left: 50px;
+} */
+
+.trend3round{
+      position: absolute;
+      top: 1070px;
+      left: 50px;
+} 
+
+    .trend1{
+        width: 500px;
+        height: 300px;
+    }
+
+     .trend2{
+        width: 500px;
+        height: 300px;
+    }
+    
+    .paragraphh1{
+    font-family: 'Poppins-Medium', serif;
+    font-size: 1rem;
+    align-items: left;
+    }
+    .paragraphp{
+    font-family: 'Poppins-SemiBold', serif;
+    font-size: 0.8rem;
+    }
+
+.slideshow {
+  position: relative;
+  width: 500px;   /* adjust to your needs */
+  height: 300px;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1s;
+}
+
+.slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.trend1round,
+.trend2round {
+  position: absolute;
+  bottom: 10px;  /* adjust placement */
+  left: 10px;
+
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.trend1round:hover {
+  animation: bounce 0.5s;
+}
+
+.trend2round:hover {
+  animation: bounce 0.5s;
+}
+
+.trend3round:hover {
+  animation: bounce 0.5s;
+}
+
+.trend4round:hover {
+  animation: bounce 0.5s;
+}
+
+.trend5round:hover {
+  animation: bounce 0.5s;
+}
+
+.trend6round:hover {
+  animation: bounce 0.5s;
+}
+
+@keyframes bounce {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+
+/* ARTICLES */
+
+.trend4round{
+      position: absolute;
+      top: 470px;
+      left: 620px;
+} 
+
+.trend5round{
+      position: absolute;
+      top: 940px;
+      left: 620px;
+} 
+
+.trend6round{
+      position: absolute;
+      top: 1230px;
+      left: 620px;
+} 
+
+  .article1{
+        width: 300px;
+        height: 200px;
+    }
+
+     .article2{
+        width: 300px;
+        height: 200px;
+    }
+
+     .article3{
+        width: 300px;
+        height: 200px;
+    }
+
+/* WORKSHOPS */
+
+ .workshop1{
+        width: 200px;
+        height: 100px;
+    }
+
+     .workshop2{
+          width: 200px;
+        height: 100px;
+    }
+
+     .workshop3{
+           width: 200px;
+        height: 100px;
+    }
+
+    .workshop4{
+           width: 200px;
+        height: 100px;
+    }
+
+
+    .vertical-line2 {
+        margin-left: 555px;
+        margin-top: -550px;
+        border-left: 2px solid black; /* Adjust width, style, and color as needed */
+        height: 1000px; /* Set the desired height of the line */
+    }
+
+    .vertical-line3 {
+        margin-left: 940px;
+        margin-top: -1000px;
+        border-left: 2px solid black; /* Adjust width, style, and color as needed */
+        height: 1000px; /* Set the desired height of the line */
+    }
+
+ 
+
+    hr {
+  border: none; /* Remove default border */
+  border-top: 2px solid #000000; /* Add a custom top border for the line */
+  margin: 20px 0; /* Add space above and below the line */
+  width: 100%;
+  margin-bottom: 40px; /* Set the width of the line */
+  color: blue; /* This property might not be consistently applied for the line color, use border-color instead */
+}
+  
+
+
+/* FONTS */
+
+
+@font-face {
+  font-family: 'SubwayGraph-R7V';
+  src: url('fonts/SubwayGraph-R7V.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Orange-Squash-Demo';
+  src: url('fonts/Orange-Squash-Demo.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins-SemiBold';
+  src: url('fonts/Poppins-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins-Medium';
+  src: url('fonts/Poppins-Medium.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
